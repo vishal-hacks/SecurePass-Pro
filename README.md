@@ -6,6 +6,14 @@ built using Python and Tkinter.
 Developed as Task 01 of the Python Developer
 Internship at Auspify Technologies.
 
+## 📥 Download Application
+
+[![Download SecurePass Pro](https://img.shields.io/badge/Download-SecurePass%20Pro-blue?style=for-the-badge&logo=windows)](https://github.com/vishal-hacks/SecurePass-Pro/releases/latest)
+
+- Version: v1.0.0
+- Platform: Windows
+- No separate Python installation required.
+
 ## ✨ Features
 
 - Secure random password generation
