@@ -1,0 +1,32 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment Variables
+.env
+
+# Build and Distribution
+build/
+dist/
+*.spec
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Temporary Files
+*.tmp
+*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Sensitive Password History
+password_history.json
+password_history.txt

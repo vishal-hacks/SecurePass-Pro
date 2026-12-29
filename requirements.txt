@@ -1,0 +1,3 @@
+# SecurePass Pro - Password Generator
+# Uses Python standard library modules.
+# No external dependencies required.
